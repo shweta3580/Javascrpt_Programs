@@ -1,0 +1,10 @@
+let length = Number(prompt("Enter length:"));
+let width = Number(prompt("Enter width:"));
+
+let perimeter = 2 * (length + width);
+let area = length * width;
+
+console.log("Perimeter:", perimeter);
+console.log("Area:", area);
+
+console.log("Is perimeter greater than area?", perimeter > area);
